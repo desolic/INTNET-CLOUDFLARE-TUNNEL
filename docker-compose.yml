@@ -14,7 +14,7 @@
 
 services:
   cloudflared:
-    image: cloudflare/cloudflared:2026.7.3
+    image: cloudflare/cloudflared:2026.11.2
     container_name: intnet-cloudflare-tunnel
     restart: unless-stopped
     # --no-autoupdate: cloudflared's updater is on by default and has no

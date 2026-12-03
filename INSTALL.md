@@ -97,6 +97,10 @@ Für jede weitere App einen weiteren Public Hostname nach Schritt 4 anlegen; ein
 
 Projekt → Compose-Datei bearbeiten → Tag in der `image:`-Zeile anheben → speichern → **Aktion → Neu erstellen**. Das neue Image wird dabei automatisch geladen.
 
+Ein bloßes **Neu starten** genügt nicht: Der Container läuft dann weiter mit dem alten Image. Ob die neue Version aktiv ist, zeigt das Dashboard unter Zero Trust → **Networks → Tunnels** → Tunnel → Connectors.
+
+Beim Neu erstellen ist der Tunnel kurz getrennt; laufende WebSocket- oder SSH-Verbindungen brechen ab und müssen sich neu aufbauen.
+
 Der Auto-Updater ist per `--no-autoupdate` deaktiviert, damit der Versions-Pin verbindlich bleibt. Versionswechsel passieren ausschließlich über den Tag.
 
 ## Fehlerbilder
