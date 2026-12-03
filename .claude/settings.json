@@ -3,5 +3,11 @@
     "commit": "",
     "pr": "",
     "sessionUrl": false
+  },
+  "env": {
+    "GIT_AUTHOR_NAME": "Desolic Digital Media",
+    "GIT_AUTHOR_EMAIL": "technik@desolic.de",
+    "GIT_COMMITTER_NAME": "Desolic Digital Media",
+    "GIT_COMMITTER_EMAIL": "technik@desolic.de"
   }
 }
